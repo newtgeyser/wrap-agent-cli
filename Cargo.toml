@@ -1,0 +1,11 @@
+[package]
+name = "wac"
+version = "0.1.0"
+edition = "2021"
+description = "Wrap Agent CLI - Manage and communicate with Claude Code instances in tmux sessions"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+serde_json = "1"
+anyhow = "1"
+dirs = "6"
